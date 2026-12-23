@@ -1,7 +1,7 @@
 // Mengambil versi terbaru dan jumlah unduhan dari GitHub Releases untuk produk yang punya data-repo.
 // Bila gagal (offline, batas permintaan), teks bawaan di HTML tetap dipakai.
 (function () {
-  document.querySelectorAll('.product[data-repo]').forEach(function (el) {
+  document.querySelectorAll('[data-repo]').forEach(function (el) {
     var repo = el.getAttribute('data-repo');
     fetch('https://api.github.com/repos/' + repo + '/releases', { headers: { Accept: 'application/vnd.github+json' } })
       .then(function (r) { return r.ok ? r.json() : Promise.reject(); })
