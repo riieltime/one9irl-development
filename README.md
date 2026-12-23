@@ -11,12 +11,16 @@ Situs statis (HTML, CSS, JS), tanpa build. Aktifkan dengan Settings, Pages, Sour
 
 Copyright © 2026 one9irl
 
+## Halaman produk
+- `index.html`: beranda satu halaman untuk semua produk.
+- `qbox/index.html`: halaman Q'Box. DesktopTV dan Class-XP punya halaman sendiri di akun masing-masing (tautan "Info dan panduan" dan "Info dan fitur").
+
 ## Struktur gambar
 ```
 assets/
   desktoptv/   icon.png, hero.jpg, ...
   class-xp/    icon.png, hero.jpg, ...
   qbox/        icon.png, hero.jpg, ...
-  brand/       logo, favicon, og-image
+  brand/       logo.png, banner.jpg, favicon-64.png, apple-touch-icon.png, og-image.jpg
 ```
 Satu folder per produk. `icon.png` (192x192) dan `hero.jpg` (lebar sekitar 1100 px, di bawah 300 KB) dipakai di kartu produk. Nama berkas huruf kecil tanpa spasi. Repo ini publik: jangan unggah gambar yang menampilkan PIN, IP, kode perangkat, atau QR yang bisa dipindai.
