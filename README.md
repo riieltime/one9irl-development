@@ -7,6 +7,16 @@ Situs statis (HTML, CSS, JS), tanpa build. Aktifkan dengan Settings, Pages, Sour
 ## Mengubah isi
 - Teks produk: `index.html` (satu `<article class="product">` per produk).
 - Produk dengan atribut `data-repo="pemilik/repo-rilis"` otomatis menampilkan versi terbaru dan jumlah unduhan, dan tombol Unduh menunjuk ke APK rilis terbaru.
-- Class-XP masih "Segera hadir". Saat sudah ada rilis publik: ganti tombol `data-dl-state="soon"` dengan tombol Unduh, dan tambahkan `data-repo`.
+- Class-XP sementara diunduh lewat sfile. Saat sudah ada rilis GitHub publik: tambahkan `data-repo` dan atribut `data-dl` pada tombol Unduh.
 
 Copyright © 2026 one9irl
+
+## Struktur gambar
+```
+assets/
+  desktoptv/   icon.png, hero.jpg, ...
+  class-xp/    icon.png, hero.jpg, ...
+  qbox/        icon.png, hero.jpg, ...
+  brand/       logo, favicon, og-image
+```
+Satu folder per produk. `icon.png` (192x192) dan `hero.jpg` (lebar sekitar 1100 px, di bawah 300 KB) dipakai di kartu produk. Nama berkas huruf kecil tanpa spasi. Repo ini publik: jangan unggah gambar yang menampilkan PIN, IP, kode perangkat, atau QR yang bisa dipindai.
